@@ -1,5 +1,3 @@
-## There is a set of user-created themes, you can find them [here](https://github.com/K1rakishou/Kuroba-Experimental/issues/203)
-
 The app has only two themes: Light and Dark. 
 
 You can switch between them manually (by clicking the sun/moon icon in the drawer) or you can just leave it to your system (only works on Android Q and above and is disabled by default. To enable it back go to Settings -> Theme -> Click three dot menu -> Uncheck "Ignore system Day/Night mode").
